@@ -1,1 +1,1 @@
-Web Tailwind Pertama Gua!!!
+Web Pertama Pakai JS!!!!
