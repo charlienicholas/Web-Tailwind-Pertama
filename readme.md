@@ -1,1 +1,1 @@
-Web Pertama Pakai JS!!!!
+Web Kalkulator Sederhana
